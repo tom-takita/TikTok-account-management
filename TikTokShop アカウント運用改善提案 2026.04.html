@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<!-- saved from url=(0092)file:///C:/Users/takit/Downloads/Company/Company/CEO/slides/output/tiktok-shop-strategy.html -->
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TikTokShop アカウント運用改善提案 2026.04</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link rel="stylesheet" href="./TikTokShop アカウント運用改善提案 2026.04_files/css2">
+  <style>
+    /* ===== カラーパレット（3色） =====
+       --navy  : 構造・権威・見出し
+       --blue  : 推奨アクション・ポジティブ
+       --amber : 注意・強調・現状の問題
+    ================================================ */
+    :root {
+      --navy:     #1e3057;
+      --navy-lt:  #2d4a80;
+      --blue:     #4a8fd4;
+      --blue-lt:  #deeeff;
+      --amber:    #d4911a;
+      --amber-lt: #fff5e0;
+      --ink:      #1a2438;
+      --muted:    #6a7689;
+      --line:     #e3e7ee;
+      --paper:    #ffffff;
+      --bg:       #f2f5f9;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #d8dde6;
+      font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .deck {
+      display: grid;
+      gap: 24px;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    /* ========== スライド共通 ========== */
+    .slide {
+      position: relative;
+      width: 1280px;
+      height: 720px;
+      overflow: hidden;
+      background: var(--paper);
+      padding: 48px 64px;
+    }
+
+    /* ページ番号 */
+    .slide::after {
+      content: attr(data-page);
+      position: absolute;
+      right: 24px;
+      bottom: 16px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .1em;
+    }
+
+    /* 上部アクセントバー */
+    .bar {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, var(--navy) 0%, var(--blue) 65%, var(--amber) 100%);
+    }
+
+    .kicker {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .24em;
+      color: var(--blue);
+      margin-bottom: 12px;
+    }
+
+    h1, h2 {
+      font-family: "Noto Serif JP", "Hiragino Mincho ProN", serif;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    h1 { font-size: 62px; line-height: 1.12; }
+    h2 { font-size: 36px; line-height: 1.2; margin-bottom: 6px; }
+    h3 { font-size: 18px; font-weight: 700; color: var(--navy); line-height: 1.35; }
+
+    /* ========== 1. 表紙 ========== */
+    .slide.cover {
+      background: linear-gradient(140deg, var(--navy) 0%, #253f6e 100%);
+      padding: 60px 64px;
+    }
+    .slide.cover::after { color: rgba(255,255,255,.3); }
+    .cover-badge {
+      display: inline-block;
+      padding: 5px 14px;
+      border: 1px solid rgba(255,255,255,.25);
+      color: rgba(255,255,255,.7);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .22em;
+      margin-bottom: 32px;
+    }
+    .cover h1 { color: #fff; font-size: 62px; line-height: 1.1; margin-bottom: 22px; max-width: 880px; }
+    .cover h1 .hl { color: var(--amber); }
+    .cover .sub {
+      color: rgba(255,255,255,.7);
+      font-size: 18px;
+      line-height: 1.65;
+      max-width: 700px;
+      margin-bottom: 36px;
+    }
+    .cover-conclusion {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 26px;
+      background: rgba(255,255,255,.07);
+      border-left: 4px solid var(--amber);
+      color: #fff;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.5;
+      max-width: 780px;
+    }
+    .cover-meta {
+      position: absolute;
+      right: 64px;
+      bottom: 36px;
+      color: rgba(255,255,255,.45);
+      font-size: 12px;
+      text-align: right;
+      line-height: 2;
+    }
+
+    /* ========== 2. 結論先出し ========== */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 28px;
+    }
+    .summary-card {
+      padding: 26px 22px;
+      background: var(--bg);
+      border-top: 4px solid var(--blue);
+    }
+    .summary-card .snum {
+      font-family: "Noto Serif JP", serif;
+      font-size: 44px;
+      font-weight: 900;
+      color: var(--blue);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .summary-card h3 { font-size: 20px; margin-bottom: 8px; }
+    .summary-card p { font-size: 14px; color: var(--ink); line-height: 1.65; }
+
+    /* ========== 3. アルゴリズム ========== */
+    .algo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 44px;
+    }
+    .algo-card {
+      padding: 30px 24px 24px;
+      background: var(--bg);
+      border-bottom: 4px solid var(--navy);
+      position: relative;
+    }
+    .algo-card .anum {
+      position: absolute;
+      top: -16px;
+      left: 24px;
+      width: 32px;
+      height: 32px;
+      background: var(--navy);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Noto Serif JP", serif;
+      font-size: 16px;
+      font-weight: 900;
+    }
+    .algo-card .a-cause {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--muted);
+      padding-top: 6px;
+      margin-bottom: 4px;
+      letter-spacing: .04em;
+    }
+    .algo-card .a-arrow {
+      font-size: 24px;
+      color: var(--blue);
+      line-height: 1;
+      margin: 4px 0;
+    }
+    .algo-card .a-effect {
+      font-family: "Noto Serif JP", serif;
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--blue);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .algo-card p {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .alert-bar {
+      margin-top: 22px;
+      padding: 14px 20px;
+      background: var(--amber-lt);
+      border-left: 4px solid var(--amber);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    /* ========== 4. コンテンツ戦略 ========== */
+    .content-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 28px;
+    }
+    .content-card { border: 1px solid var(--line); overflow: hidden; }
+    .c-head {
+      padding: 13px 18px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .16em;
+      color: #fff;
+    }
+    .c-h1 { background: var(--navy); }
+    .c-h2 { background: var(--blue); }
+    .c-h3 { background: var(--amber); }
+    .c-body { padding: 16px 18px; }
+    .c-title { font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+    .c-list { list-style: none; padding: 0; }
+    .c-list li {
+      padding: 7px 0 7px 18px;
+      position: relative;
+      font-size: 14px;
+      color: var(--ink);
+      font-weight: 500;
+      line-height: 1.45;
+      border-bottom: 1px solid var(--line);
+    }
+    .c-list li:last-child { border-bottom: none; }
+    .c-list li::before { content: "▸"; position: absolute; left: 0; color: var(--blue); }
+    .c-freq {
+      margin-top: 12px;
+      padding: 9px 12px;
+      background: var(--bg);
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--navy);
+      text-align: center;
+      letter-spacing: .06em;
+    }
+    .content-note {
+      margin-top: 14px;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* ========== 5. カレンダー ========== */
+    .cal-wrap { margin-top: 24px; }
+    .cal-head-row {
+      display: grid;
+      grid-template-columns: 90px repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .cal-head-row > div {
+      text-align: center;
+      padding: 8px 6px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      color: var(--muted);
+    }
+    .cal-head-row > div.live-head {
+      background: var(--amber-lt);
+      color: var(--amber);
+    }
+    .cal-data-row {
+      display: grid;
+      grid-template-columns: 90px repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .row-label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.4;
+    }
+    .cal-cell {
+      padding: 14px 10px;
+      text-align: center;
+      border: 1px solid var(--line);
+      background: var(--paper);
+    }
+    .cal-cell.c-reg  { background: #eff6ff; border-color: #a8c8ee; }
+    .cal-cell.c-pre  { background: var(--amber-lt); border-color: #e8c080; }
+    .cal-cell.c-live { background: var(--navy); border-color: var(--navy); }
+    .cal-cell.c-cut  { background: #eff6ff; border-color: #a8c8ee; }
+    .cal-cell .ci    { font-size: 22px; line-height: 1; margin-bottom: 4px; }
+    .cal-cell .ct    { font-size: 12px; font-weight: 700; color: var(--ink); line-height: 1.3; }
+    .cal-cell .cs    { font-size: 11px; color: var(--muted); margin-top: 3px; }
+    .cal-cell.c-live .ct { color: #fff; }
+    .cal-cell.c-live .cs { color: rgba(255,255,255,.6); }
+    .cal-legend {
+      display: flex;
+      gap: 24px;
+      margin-top: 14px;
+      font-size: 11px;
+      color: var(--muted);
+      align-items: center;
+    }
+    .leg-dot {
+      display: inline-block;
+      width: 10px; height: 10px;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+
+    /* ========== 6. 安全ルール ========== */
+    .safety-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      margin-top: 28px;
+    }
+    .safety-panel { border: 1px solid var(--line); overflow: hidden; }
+    .s-head {
+      padding: 13px 20px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .s-head.ok { background: var(--blue); color: #fff; }
+    .s-head.ng { background: #c82828; color: #fff; }
+    .safety-panel ul { list-style: none; padding: 0 20px; }
+    .safety-panel ul li {
+      padding: 11px 0 11px 22px;
+      position: relative;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink);
+      border-bottom: 1px solid var(--line);
+      line-height: 1.5;
+    }
+    .safety-panel ul li:last-child { border-bottom: none; }
+    .s-ok li::before { content: "✓"; position: absolute; left: 0; color: var(--blue); font-weight: 900; }
+    .s-ng li::before { content: "✕"; position: absolute; left: 0; color: #c82828; font-weight: 900; }
+    .safety-note {
+      margin-top: 18px;
+      padding: 13px 18px;
+      background: var(--amber-lt);
+      border-left: 4px solid var(--amber);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    /* ========== 7. まとめ ========== */
+    .slide.closing {
+      background: linear-gradient(140deg, var(--navy) 0%, #253f6e 100%);
+      padding: 56px 64px;
+    }
+    .slide.closing::after { color: rgba(255,255,255,.3); }
+    .closing-kicker {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .24em;
+      color: rgba(255,255,255,.5);
+      margin-bottom: 14px;
+    }
+    .closing h2 {
+      color: #fff;
+      font-size: 40px;
+      max-width: 900px;
+      line-height: 1.25;
+      margin-bottom: 28px;
+    }
+    .closing h2 .hl { color: var(--amber); }
+    .closing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 8px;
+    }
+    .cs-card {
+      padding: 22px 20px;
+      background: rgba(255,255,255,.07);
+      border-top: 3px solid var(--blue);
+    }
+    .cs-card.amber-top { border-top-color: var(--amber); }
+    .cs-card .cn {
+      font-family: "Noto Serif JP", serif;
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--blue);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .cs-card.amber-top .cn { color: var(--amber); }
+    .cs-card .ct { font-size: 17px; font-weight: 700; color: #fff; margin-bottom: 6px; }
+    .cs-card .cs { font-size: 13px; color: rgba(255,255,255,.6); line-height: 1.55; }
+    .closing-tip {
+      margin-top: 20px;
+      padding: 14px 18px;
+      background: rgba(255,255,255,.07);
+      border-left: 4px solid var(--amber);
+      color: rgba(255,255,255,.85);
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.6;
+    }
+    .closing-footer {
+      position: absolute;
+      left: 64px; right: 64px; bottom: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255,255,255,.12);
+      color: rgba(255,255,255,.4);
+      font-size: 11px;
+    }
+
+    @media (max-width: 1320px) {
+      .deck { padding: 16px; }
+      .slide { width: min(100vw - 32px, 1280px); height: auto; min-height: 56.25vw; }
+    }
+    @media print {
+      body { background: #fff; }
+      .deck { display: block; padding: 0; gap: 0; }
+      .slide { page-break-after: always; width: 1280px; height: 720px; }
+    }
+  </style>
+</head>
+<body>
+<main class="deck">
+
+  <!-- ===== 1. 表紙 ===== -->
+  <section class="slide cover" data-page="1 / 7">
+    <div class="cover-badge">INTERNAL STRATEGY DECK ｜ 2026.04.26</div>
+    <h1>TikTokShop<br>アカウント運用<span class="hl">改善提案</span></h1>
+    <p class="sub">
+      ライブ配信の集客力を高め、フォロワー離脱を止めるための<br>SNS運用方針とアカウント安全ガイドライン
+    </p>
+    <div class="cover-conclusion">
+      週3本の動画投稿 × 月1ライブ で<br>フォロワー離脱を防ぎ、ライブ集客を最大化できる
+    </div>
+    <div class="cover-meta">
+      対象：役員・営業部責任者<br>
+      所要時間：約3分
+    </div>
+  </section>
+
+  <!-- ===== 2. 結論（先出し） ===== -->
+  <section class="slide" data-page="2 / 7">
+    <div class="bar"></div>
+    <p class="kicker">CONCLUSION FIRST ｜ この提案の3つの結論</p>
+    <h2>結論を先にお伝えします</h2>
+    <div class="summary-grid">
+      <div class="summary-card">
+        <div class="snum">01</div>
+        <h3>週3本の<br>動画投稿が必須</h3>
+        <p>月1ライブのみでは<br>アルゴリズムが<br>アカウントを非アクティブと判断し<br>フォロワー離脱が続く</p>
+      </div>
+      <div class="summary-card">
+        <div class="snum">02</div>
+        <h3>非掲載商品の<br>投稿は問題なし</h3>
+        <p>TikTokShopに登録していない<br>商品の動画はペナルティ対象外。<br>コーデ・ライフスタイル動画を<br>積極的に活用できる</p>
+      </div>
+      <div class="summary-card">
+        <div class="snum">03</div>
+        <h3>明確なNGを<br>守れば安全に運用できる</h3>
+        <p>凍結リスクは管理できる。<br>禁止行為を把握・徹底することで<br>アカウントを安全に<br>維持・成長させられる</p>
+      </div>
+    </div>
+    <p style="margin-top: 18px; font-size: 13px; color: var(--muted);">
+      ※ 以下のスライドで「なぜ」→「具体的に何を」→「まとめ」の順に説明します
+    </p>
+  </section>
+
+  <!-- ===== 3. なぜ？アルゴリズムの仕組み ===== -->
+  <section class="slide" data-page="3 / 7">
+    <div class="bar"></div>
+    <p class="kicker">WHY ｜ フォロワーが減り続ける理由</p>
+    <h2>TikTokアルゴリズムの3原則</h2>
+    <div class="algo-grid">
+      <div class="algo-card">
+        <div class="anum">1</div>
+        <div class="a-cause">投稿頻度</div>
+        <div class="a-arrow">↓</div>
+        <div class="a-effect">FYP（おすすめ）<br>への露出量</div>
+        <p>投稿が少ないアカウントほど「おすすめ」に表示されにくくなる</p>
+      </div>
+      <div class="algo-card">
+        <div class="anum">2</div>
+        <div class="a-cause">エンゲージメント率</div>
+        <div class="a-arrow">↓</div>
+        <div class="a-effect">既存フォロワーへの<br>リーチ量</div>
+        <p>動画を出さない期間が続くと、既存フォロワーへの配信も自動的に減る</p>
+      </div>
+      <div class="algo-card">
+        <div class="anum">3</div>
+        <div class="a-cause">継続的な価値提供</div>
+        <div class="a-arrow">↓</div>
+        <div class="a-effect">フォロワー<br>定着率</div>
+        <p>「月1ライブのみ」では視聴者がフォローし続ける理由が生まれない</p>
+      </div>
+    </div>
+    <div class="alert-bar">
+      ⚠ 月1回のライブのみ ＝ 28日間の空白期間。この間、アルゴリズムはアカウントを「非アクティブ」と判断し、フォロワーへのリーチが継続的に低下する
+    </div>
+  </section>
+
+  <!-- ===== 4. 何を投稿するか？コンテンツ戦略 ===== -->
+  <section class="slide" data-page="4 / 7">
+    <div class="bar"></div>
+    <p class="kicker">WHAT ｜ 投稿コンテンツの設計</p>
+    <h2>推奨コンテンツ 3カテゴリー</h2>
+    <div class="content-grid">
+      <div class="content-card">
+        <div class="c-head c-h1">カテゴリー 01　ライブ関連</div>
+        <div class="c-body">
+          <div class="c-title">ライブを軸にした<br>コンテンツ</div>
+          <ul class="c-list">
+            <li>ライブ前の予告・商品チラ見せ</li>
+            <li>ライブ切り抜き（盛り上がり場面）</li>
+            <li>購入者の着用・感想紹介</li>
+          </ul>
+          <div class="c-freq">ライブ前後1週間 ／ 毎日投稿</div>
+        </div>
+      </div>
+      <div class="content-card">
+        <div class="c-head c-h2">カテゴリー 02　ライフスタイル</div>
+        <div class="c-body">
+          <div class="c-title">コーデ・日常系<br>コンテンツ</div>
+          <ul class="c-list">
+            <li>スタッフのコーデ提案</li>
+            <li>季節・トレンドスタイリング</li>
+            <li>TikTokShop非掲載商品もOK</li>
+          </ul>
+          <div class="c-freq">通常期間 ／ 週2〜3本</div>
+        </div>
+      </div>
+      <div class="content-card">
+        <div class="c-head c-h3">カテゴリー 03　商品教育</div>
+        <div class="c-body">
+          <div class="c-title">購入前の疑問に<br>答えるコンテンツ</div>
+          <ul class="c-list">
+            <li>素材・サイズ感・洗濯方法</li>
+            <li>着回し・コーディネート比較</li>
+            <li>次回ライブ入荷予告</li>
+          </ul>
+          <div class="c-freq">通常期間 ／ 週1〜2本</div>
+        </div>
+      </div>
+    </div>
+    <p class="content-note">
+      ✅ TikTokShop非掲載商品の投稿はペナルティ対象外。ただし動画・ライブ内で外部ECサイトへの誘導は禁止（プロフィールのリンクツリー経由は可）
+    </p>
+  </section>
+
+  <!-- ===== 5. 月間カレンダー ===== -->
+  <section class="slide" data-page="5 / 7">
+    <div class="bar"></div>
+    <p class="kicker">HOW ｜ 月間実行スケジュール（例：毎月15日ライブ）</p>
+    <h2>月間投稿カレンダー</h2>
+
+    <div class="cal-wrap">
+      <!-- ヘッダー行 -->
+      <div class="cal-head-row">
+        <div></div>
+        <div>第1週<br><span style="font-weight:500; font-size:10px;">1〜7日</span></div>
+        <div class="live-head">▶ ライブ前週<br><span style="font-weight:500; font-size:10px;">8〜14日</span></div>
+        <div class="live-head" style="background: var(--amber-lt); color:var(--amber); font-weight:900;">📡 ライブ当日<br><span style="font-size:10px;">15日</span></div>
+        <div>第3〜4週<br><span style="font-weight:500; font-size:10px;">16日〜末日</span></div>
+      </div>
+
+      <!-- 投稿頻度 -->
+      <div class="cal-data-row">
+        <div class="row-label">投稿<br>頻度</div>
+        <div class="cal-cell c-reg">
+          <div class="ci">🎬</div>
+          <div class="ct">週3本</div>
+          <div class="cs">ライフスタイル</div>
+        </div>
+        <div class="cal-cell c-pre">
+          <div class="ci">📣</div>
+          <div class="ct">毎日投稿</div>
+          <div class="cs">予告・チラ見せ</div>
+        </div>
+        <div class="cal-cell c-live">
+          <div class="ci">🔴</div>
+          <div class="ct">LIVE配信</div>
+          <div class="cs">告知→配信→切り抜き</div>
+        </div>
+        <div class="cal-cell c-cut">
+          <div class="ci">✂️</div>
+          <div class="ct">週3本</div>
+          <div class="cs">切り抜き・着用紹介</div>
+        </div>
+      </div>
+
+      <!-- コンテンツ内容 -->
+      <div class="cal-data-row">
+        <div class="row-label">テーマ</div>
+        <div class="cal-cell" style="background:#fafbfd;">
+          <div class="ct" style="font-size:12px; color:var(--ink);">コーデ提案<br>入荷・トレンド紹介<br>商品教育</div>
+        </div>
+        <div class="cal-cell" style="background:#fffbf0;">
+          <div class="ct" style="font-size:12px; color:var(--ink);">販売商品チラ見せ<br>「○日後LIVE！」<br>カウントダウン告知</div>
+        </div>
+        <div class="cal-cell" style="background:var(--navy);">
+          <div class="ct" style="font-size:12px; color:rgba(255,255,255,.9);">ライブ開始直前告知<br>→ LIVE配信<br>→ 終了後お礼・切り抜き</div>
+        </div>
+        <div class="cal-cell" style="background:#fafbfd;">
+          <div class="ct" style="font-size:12px; color:var(--ink);">切り抜き・着用紹介<br>レビュー紹介<br>次回ライブ告知</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cal-legend">
+      <span><span class="leg-dot" style="background:#eff6ff; border:1px solid #a8c8ee;"></span>週3本（通常）</span>
+      <span><span class="leg-dot" style="background:var(--amber-lt); border:1px solid #e8c080;"></span>毎日投稿（ライブ前週）</span>
+      <span><span class="leg-dot" style="background:var(--navy);"></span>LIVE配信日</span>
+    </div>
+  </section>
+
+  <!-- ===== 6. 安全ルール ===== -->
+  <section class="slide" data-page="6 / 7">
+    <div class="bar"></div>
+    <p class="kicker">RISK MANAGEMENT ｜ アカウント保護ガイドライン</p>
+    <h2>やってよいこと / やってはいけないこと</h2>
+    <div class="safety-grid">
+      <div class="safety-panel">
+        <div class="s-head ok">✓ &nbsp;安全な運用（DO）</div>
+        <ul class="s-ok">
+          <li>TikTokShop非掲載商品の動画・コーデ投稿</li>
+          <li>ライブ後の切り抜き動画を通常投稿として公開</li>
+          <li>プロフィールのリンクツリー経由で自社サイトへ誘導</li>
+          <li>予約販売商品は個別DMでのみ案内</li>
+          <li>週次でアカウント健全性スコアを確認</li>
+        </ul>
+      </div>
+      <div class="safety-panel">
+        <div class="s-head ng">✕ &nbsp;ペナルティ対象（DON'T）</div>
+        <ul class="s-ng">
+          <li>ライブ・動画内でInstagram / YouTubeへ口頭・文字で誘導</li>
+          <li>ライブ・動画内で自社ECサイトURLを表示・案内</li>
+          <li>他SNSと同時配信して他プラットフォームのUIが映り込む</li>
+          <li>他プラットフォームのウォーターマーク付き動画を転用</li>
+          <li>TikTokShop以外の購買リンクを動画内に直接挿入</li>
+        </ul>
+      </div>
+    </div>
+    <div class="safety-note">
+      ⚠ ペナルティは累積制。軽微な違反でも重なれば永久凍結となる。「アカウント健全性」を毎週確認し、ポイントが発生したら即座に原因を特定・是正すること。
+    </div>
+  </section>
+
+  <!-- ===== 7. まとめ・Next Action ===== -->
+  <section class="slide closing" data-page="7 / 7">
+    <div class="closing-kicker">NEXT ACTION ｜ まとめ</div>
+    <h2>今週から<span class="hl">始める</span>3つのアクション</h2>
+    <div class="closing-grid">
+      <div class="cs-card">
+        <div class="cn">今週</div>
+        <div class="ct">アカウント健全性の確認</div>
+        <div class="cs">TikTok Shopセラーセンターで<br>現在のペナルティポイントと<br>スコアを確認する</div>
+      </div>
+      <div class="cs-card">
+        <div class="cn">今月</div>
+        <div class="ct">週3本の動画投稿を開始</div>
+        <div class="cs">スマホ縦撮り・テロップあり・<br>15〜45秒のコーデ動画を<br>継続投稿する</div>
+      </div>
+      <div class="cs-card amber-top">
+        <div class="cn">次回ライブ前</div>
+        <div class="ct">1週間カウントダウン開始</div>
+        <div class="cs">「○日後LIVE！」予告動画を<br>毎日投稿してアルゴリズムを<br>活性化してからライブに臨む</div>
+      </div>
+    </div>
+    <div class="closing-tip">
+      💡 予約販売との相性問題：TikTokShopライブは「即日〜3日以内出荷」商品に絞り、予約販売はLINE・自社サイト誘導に切り分けることで解決できる
+    </div>
+    <div class="closing-footer">
+      <span>有限会社石川商店（ISHIKAWA-LABO）</span>
+      <span>CLCO資料 ｜ 2026.04.26</span>
+    </div>
+  </section>
+
+</main>
+
+
+</body></html>
